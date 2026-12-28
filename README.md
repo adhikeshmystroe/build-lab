@@ -7,6 +7,10 @@
   <img src="https://img.shields.io/badge/Panvel-India-2EA44F?style=for-the-badge" alt="Location" />
 </p>
 
+<p align="center">
+  <img src="wallpaper.png" width="100%" alt="Dark anime wallpaper" />
+</p>
+
 <p align="center">✨ Welcome to my creative technology space!</p>
 
 ## 🪐 About Me
